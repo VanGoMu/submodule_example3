@@ -1,0 +1,3 @@
+[submodule "submodulo/example2"]
+	path = submodulo/example2
+	url = ../submodule_example2
